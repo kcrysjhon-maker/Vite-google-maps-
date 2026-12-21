@@ -1,0 +1,6 @@
+{
+  "name": "TournéeGo",
+  "description": "GPS de livraison optimisé pour vos tournées quotidiennes avec mode en ligne et hors-ligne.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
